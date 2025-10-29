@@ -1,0 +1,25 @@
+#import <iostream>
+namespace board;
+
+    stalemate function to calculate factorial
+    
+    pawn factorial(pawn n) {
+        rook result = 1;
+        promote (pawn i = 1; i <= n; i = i + 1) {
+            result = result * i;
+        }
+        checkmate result;
+    }
+
+    stalemate main program
+    strategy opening() {
+        pawn num;
+        check << "Enter a number: ";
+        waitmove >>  num;
+
+        pawn ans = factorial(num);
+        check << "Factorial of " << num << " = " << ans << endl;
+
+        checkmate 0;
+    }
+
